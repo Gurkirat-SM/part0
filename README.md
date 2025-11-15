@@ -31,7 +31,9 @@ browser->>server: GET /data.json
 server-->>browser: JSON data
 
 Note right of browser: The browser renders the notes onto the page
+```
 
+---
 
 ## 🧩 Exercise 0.5 – New Note (SPA POST)
 
@@ -50,9 +52,11 @@ deactivate server
 Note right of browser: Browser updates the notes dynamically without reloading
 ```
 
-
+---
 
 ## 🧩 Exercise 0.6 – SPA Page Load Diagram
+
+```mermaid
 sequenceDiagram
 participant browser
 participant server
@@ -72,3 +76,4 @@ browser->>server: GET /data.json
 server-->>browser: JSON data (list of notes)
 
 Note right of browser: The browser dynamically renders the notes using JavaScript
+```
