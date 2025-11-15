@@ -33,7 +33,9 @@ server-->>browser: JSON data
 Note right of browser: The browser renders the notes onto the page
 
 
-## 🧩 Exercise 0.5 – Single Page App (SPA) POST
+## 🧩 Exercise 0.5 – New Note (SPA POST)
+
+```mermaid
 sequenceDiagram
 participant browser
 participant server
@@ -45,7 +47,9 @@ activate server
 server-->>browser: 201 Created
 deactivate server
 
-Note right of browser: Browser updates the notes list dynamically using JavaScript without reloading the page
+Note right of browser: Browser updates the notes dynamically without reloading
+```
+
 
 
 ## 🧩 Exercise 0.6 – SPA Page Load Diagram
